@@ -1,0 +1,15 @@
+{
+  "name": "dsh-tool-hub-packs",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Official compatibility packs for dsh-tool-hub",
+  "type": "module",
+  "scripts": {
+    "build:index": "node scripts/build-index.mjs",
+    "test": "node scripts/test-packs.mjs",
+    "verify:index": "node scripts/verify-index.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-27T07:06:52.588Z",
+  "generatedAt": "2026-12-28T22:03:04.182Z",
   "packs": [
     {
       "id": "codex-ui-glass",
@@ -8,7 +8,7 @@
         "zh": "Codex UI 玻璃兼容",
         "en": "Codex UI glass compat"
       },
-      "version": "1.2.1",
+      "version": "1.2.2",
       "description": {
         "zh": "当 codex-ui 开启玻璃质感时，让工具总控台的面板、Dock 按钮和侧边栏入口一起套用同样的云母/平铺玻璃效果。",
         "en": "Applies codex-ui's glass look to the tool hub panel, dock button and sidebar entry whenever its glass effect is on."
@@ -17,14 +17,14 @@
         {
           "path": "CHANGELOG.md",
           "url": "https://raw.githubusercontent.com/FenrirCait/dsh-tool-hub-packs/main/packs/codex-ui-glass/CHANGELOG.md",
-          "bytes": 3489,
-          "sha256": "dc5d8b9c042d87b3efd9997b49538d34133830f6c509792327d7c3a3964d9799"
+          "bytes": 4062,
+          "sha256": "2541b91c2732e36b19ee6d8f990d201ca0bf2fb8f5fb9aa0853cc8ea136dac7c"
         },
         {
           "path": "README.md",
           "url": "https://raw.githubusercontent.com/FenrirCait/dsh-tool-hub-packs/main/packs/codex-ui-glass/README.md",
-          "bytes": 1701,
-          "sha256": "f08ba43dab3a121bb2148ee9665d7541a9f51a90a3902c71265fae980d299395"
+          "bytes": 2276,
+          "sha256": "a52081b3fb9e07f927adc73235b0eae19b234a38c3962bd30fff6847283018dd"
         },
         {
           "path": "dsh-wordmark.svg",
@@ -41,78 +41,90 @@
         {
           "path": "manifest.json",
           "url": "https://raw.githubusercontent.com/FenrirCait/dsh-tool-hub-packs/main/packs/codex-ui-glass/manifest.json",
-          "bytes": 523,
-          "sha256": "9bceeb2a6dcab973b6607c372a8be9e39572b479e752326440f18f2fced048e8"
+          "bytes": 524,
+          "sha256": "be0f9982b0124166c3e70a11c681bfebeb1d8ae9a63d51cf481889b07a70d92c"
         },
         {
           "path": "style.css",
           "url": "https://raw.githubusercontent.com/FenrirCait/dsh-tool-hub-packs/main/packs/codex-ui-glass/style.css",
-          "bytes": 16199,
-          "sha256": "d04e9d25f6956bca11d58d735a819617695e1e964a8dde2594c6cbc691527f04"
+          "bytes": 17021,
+          "sha256": "968886d126cdadf25e153744f9bf1091138cd4099c22d1f722f33edf3b57f49f"
         }
       ]
     },
     {
       "id": "deep-ptc-skill-compat",
       "name": {
-        "zh": "Deep PTC 技能可见性兼容",
-        "en": "Deep PTC skill visibility compat"
+        "zh": "Deep PTC 技能可见性兼容（路由优先·只读缓存兜底）",
+        "en": "Deep PTC skill visibility compat (route-first, read-only cache fallback)"
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": {
-        "zh": "把 Deep PTC 的模型可见性状态以只读方式接入 Tool Hub 技能页；不读写 Deep PTC 私有存储。",
-        "en": "Exposes Deep PTC model visibility to the Tool Hub skills page read-only; never touches Deep PTC private storage."
+        "zh": "公开路由优先；DSH 认证拦截或路由失败时，只读本地 skills.json 缓存兜底，绝不写入。仅覆盖持久化的隐藏偏好，不含 Deep PTC 运行时功能锁定。",
+        "en": "Prefers Deep PTC's public route; when DSH authentication or another failure blocks it, falls back to the local skills.json cache read-only and never writes. Covers persisted hidden preferences only, not Deep PTC runtime feature locks."
       },
       "files": [
         {
+          "path": "CHANGELOG.md",
+          "url": "https://raw.githubusercontent.com/FenrirCait/dsh-tool-hub-packs/main/packs/deep-ptc-skill-compat/CHANGELOG.md",
+          "bytes": 1386,
+          "sha256": "6b59f8c577e25b71b039a3c7fd297d8202090af791b87d19e925f7653653a81c"
+        },
+        {
           "path": "README.md",
           "url": "https://raw.githubusercontent.com/FenrirCait/dsh-tool-hub-packs/main/packs/deep-ptc-skill-compat/README.md",
-          "bytes": 510,
-          "sha256": "263a6c6778e1032590694ebf9735ffd2ac82cbc61b311c68f0dd72efd3f4189c"
+          "bytes": 3196,
+          "sha256": "3993ff65008c55adbec08c09d12162f960839a96f1ee13b9ee719affea8b76d0"
         },
         {
           "path": "host.mjs",
           "url": "https://raw.githubusercontent.com/FenrirCait/dsh-tool-hub-packs/main/packs/deep-ptc-skill-compat/host.mjs",
-          "bytes": 3681,
-          "sha256": "a43ad5b4cb8a1c8101f3679f5734b48876ac1ede8e2521e723919e72408791fc"
+          "bytes": 9217,
+          "sha256": "426506b28b97c030ccea994da3b1cc434211ee0b2975d7f1118eed307edcf37d"
         },
         {
           "path": "manifest.json",
           "url": "https://raw.githubusercontent.com/FenrirCait/dsh-tool-hub-packs/main/packs/deep-ptc-skill-compat/manifest.json",
-          "bytes": 482,
-          "sha256": "753e3ae376d020320b0ea7dca9a07c382a950a978f233f6b0fb80e1e9cc3fb3d"
+          "bytes": 757,
+          "sha256": "2aa2f924264534c8a855d2541a8f17af0da59031c629b5ad07b5d4ecf4b77b4a"
         }
       ]
     },
     {
       "id": "thirdparty-lazy",
       "name": {
-        "zh": "第三方工具自动懒加载（实验）",
-        "en": "Third-party tool auto-lazy (experimental)"
+        "zh": "第三方工具显式按会话隐藏（实验）",
+        "en": "Third-party tool opt-in hide (experimental)"
       },
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": {
-        "zh": "把第三方插件带来的工具默认隐藏，通过 thirdparty_lazy 会话级启用；跳过已懒加载/核心/MCP 工具。",
-        "en": "Hides third-party plugin tools by default; enable per session via thirdparty_lazy. Skips already-lazy/core/MCP tools."
+        "zh": "默认不隐藏任何工具。通过 thirdparty_lazy 在单个会话内显式 hide/disable 精确的工具名，并用 enable 释放；只遮蔽该会话内存策略中的非受保护工具，不改动核心、MCP 或未指定的工具。",
+        "en": "Hides nothing by default. Use thirdparty_lazy to explicitly hide/disable exact tool names for one session and enable to release them; only non-protected names in that in-memory session policy are masked."
       },
       "files": [
         {
+          "path": "CHANGELOG.md",
+          "url": "https://raw.githubusercontent.com/FenrirCait/dsh-tool-hub-packs/main/packs/thirdparty-lazy/CHANGELOG.md",
+          "bytes": 2242,
+          "sha256": "fc532713fefb48fd825304a0bc8d69cd6a98929945f0d1280ce70524235dec6d"
+        },
+        {
           "path": "README.md",
           "url": "https://raw.githubusercontent.com/FenrirCait/dsh-tool-hub-packs/main/packs/thirdparty-lazy/README.md",
-          "bytes": 845,
-          "sha256": "6d0bab209e3d805ebd3d527e527aace8a26405fa650eabc955e541853e917347"
+          "bytes": 8014,
+          "sha256": "c400cd15fbcdf9644d5385bf07f06effdd0e39047d694dc3eda57d99987594e9"
         },
         {
           "path": "host.mjs",
           "url": "https://raw.githubusercontent.com/FenrirCait/dsh-tool-hub-packs/main/packs/thirdparty-lazy/host.mjs",
-          "bytes": 9201,
-          "sha256": "2b9660b788ef888a181c967bf5d369cdfb22e47e5d4a1d501db6e18f2dc356e0"
+          "bytes": 18633,
+          "sha256": "17f812692062b9aa7bf64ff5e06bceef47d5a4f3edbba5986f71dd5530b67787"
         },
         {
           "path": "manifest.json",
           "url": "https://raw.githubusercontent.com/FenrirCait/dsh-tool-hub-packs/main/packs/thirdparty-lazy/manifest.json",
-          "bytes": 547,
-          "sha256": "f5b1f98cdb7eb4b514a5cf26326e9eb204e869eaa54ecf03fca498964384dd3f"
+          "bytes": 751,
+          "sha256": "09a3b275869653ed152636f57b1303186832c6d4dbb025d75f6afa0544aca262"
         }
       ]
     }

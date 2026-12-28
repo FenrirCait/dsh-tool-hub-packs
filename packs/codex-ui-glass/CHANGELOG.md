@@ -1,5 +1,10 @@
 # codex-ui-glass
 
+## 1.2.2
+
+- Align the floating mica glass layout with Tool Hub's narrow-viewport insets: at `820px` and below, `.th-root` uses `8px` padding and gap, `.th-top` offsets itself `8px` from the top and sides, and `.th-content` uses a `72px` top inset; at `560px` and below, `.th-content` tightens to `64px` while the topbar keeps its `8px` offsets. The overrides are scoped to `data-dsh-glass-float`, leaving compat's flush layout, desktop float spacing, tokens and DOM untouched.
+- Confirmed compatible with `codex-ui v2.4.28`: the glass contract is unchanged from v2.4.26.
+
 ## 1.2.1
 
 - Keep `.th-main` free of `backdrop-filter`, and drop card/group-head blur while a dialog backdrop is open: a filter on either ancestor creates a containing block and makes the fixed group-member transfer dialog scroll with its list. Glass remains on cards, dialogs, the topbar and the side rail outside that dialog state. A dialog that itself nests another dialog also drops its blur while the inner backdrop is open, so the nested confirm anchors to the viewport too.

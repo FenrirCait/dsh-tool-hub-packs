@@ -378,3 +378,26 @@ body[data-theme='dark'] .th-root .th-brand-mark {
 :root[data-dsh-glass] .th-root .th-badge--warn {
   color: #1b1b1f !important;
 }
+
+/* Narrow viewports: follow Tool Hub's responsive insets in the floating glass layout only.
+   The extra attribute plus !important keeps these overrides above both the desktop float
+   values above and Tool Hub's base media rules. Compat's flush layout is intentionally untouched. */
+@media (max-width: 820px) {
+  :root[data-dsh-glass][data-dsh-glass-float] .th-root {
+    padding: 8px !important;
+    gap: 8px !important;
+  }
+  :root[data-dsh-glass][data-dsh-glass-float] .th-root .th-top {
+    top: 8px !important;
+    left: 8px !important;
+    right: 8px !important;
+  }
+  :root[data-dsh-glass][data-dsh-glass-float] .th-root .th-content {
+    padding-top: 72px !important;
+  }
+}
+@media (max-width: 560px) {
+  :root[data-dsh-glass][data-dsh-glass-float] .th-root .th-content {
+    padding-top: 64px !important;
+  }
+}

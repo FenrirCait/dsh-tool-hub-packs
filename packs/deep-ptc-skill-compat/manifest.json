@@ -1,14 +1,14 @@
 {
   "id": "deep-ptc-skill-compat",
   "name": {
-    "zh": "Deep PTC 技能可见性兼容",
-    "en": "Deep PTC skill visibility compat"
+    "zh": "Deep PTC 技能可见性兼容（路由优先·只读缓存兜底）",
+    "en": "Deep PTC skill visibility compat (route-first, read-only cache fallback)"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "apiVersion": 2,
   "description": {
-    "zh": "把 Deep PTC 的模型可见性状态以只读方式接入 Tool Hub 技能页；不读写 Deep PTC 私有存储。",
-    "en": "Exposes Deep PTC model visibility to the Tool Hub skills page read-only; never touches Deep PTC private storage."
+    "zh": "公开路由优先；DSH 认证拦截或路由失败时，只读本地 skills.json 缓存兜底，绝不写入。仅覆盖持久化的隐藏偏好，不含 Deep PTC 运行时功能锁定。",
+    "en": "Prefers Deep PTC's public route; when DSH authentication or another failure blocks it, falls back to the local skills.json cache read-only and never writes. Covers persisted hidden preferences only, not Deep PTC runtime feature locks."
   },
   "host": "host.mjs"
 }

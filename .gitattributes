@@ -1,0 +1,8 @@
+# The published catalog hashes raw Git blob bytes. Keep canonical LF in the index and worktree so
+# Windows checkouts cannot change pack sizes or SHA-256 values used by the installer.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary

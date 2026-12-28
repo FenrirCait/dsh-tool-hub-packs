@@ -8,8 +8,15 @@ Copy this folder into an extension root and enable it:
 The manifest declares `styles: ["style.css"]`. The host reads the CSS and the panel injects it
 while the extension is loaded.
 
-## What 1.2.1 does
+## What 1.2.2 does
 
+- Aligns floating glass with Tool Hub's narrow-viewport metrics: at `820px` and below, the root
+  uses `8px` padding and gap, the topbar sits `8px` from the top and sides, and content starts
+  `72px` below the main column's top inset; at `560px` and below, the content inset tightens to
+  `64px` while the topbar keeps its `8px` offsets. Only `data-dsh-glass-float` is affected; the
+  compat layout stays flush and desktop spacing is unchanged.
+- Remains compatible with `codex-ui v2.4.28`: its glass attributes, modes and material tokens used
+  by this pack are unchanged.
 - Uses the official DSH wordmark as a large, low-contrast background mark. The SVG is gradient-filled
   and carries a brand-blue glow; dark mode keeps the gradient instead of inverting it to grey.
 - Makes the topbar an independent floating capsule: 12px gaps, 18px corners, backdrop blur, shadow
